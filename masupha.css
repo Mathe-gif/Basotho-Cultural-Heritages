@@ -1,0 +1,41 @@
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color:blue;
+  color: pink;
+}
+
+header {
+  background-color: pink;
+  color: blue;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+display: flex;
+  justify-content: center;
+  background-color: blue;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero img {
+  width: 100%;
+  display: block;
+border-bottom: 8px solid vevlvet;
+}
